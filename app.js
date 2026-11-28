@@ -201,9 +201,11 @@ const slug = (s) => s.replace(/[çğıöşüâİ]/gi, (c) => TR_MAP[c.toLowerCas
 const num = (v) => Number(String(v).replace(/\s|TL|₺/gi, "").replace(/\.(?=\d{3}(\D|$))/g, "").replace(",", "."));
 
 async function loadFromSheets(sh) {
-  const [catText, itemText] = await Promise.all([fetchText(sh.kategoriler), fetchText(sh.urunler)]);
-  const catRows = parseCSV(catText), itemRows = parseCSV(itemText);
-  if (!("kategori_id" in (catRows[0] || {})) || !("ad" in (itemRows[0] || {})))
+  // İki linkin hangisinin hangi sayfa olduğu başlık satırından anlaşılır (sıra karışsa da çalışır)
+  const tables = (await Promise.all([fetchText(sh.urunler), fetchText(sh.kategoriler)])).map(parseCSV);
+  const isItems = (t) => "urun_id" in (t[0] || {}) || "fiyat" in (t[0] || {});
+  const itemRows = tables.find(isItems), catRows = tables.find((t) => !isItems(t));
+  if (!itemRows || !catRows || !("kategori_id" in (catRows[0] || {})))
     throw new Error("Tablo başlıkları beklenen biçimde değil");
 
   const cats = catRows

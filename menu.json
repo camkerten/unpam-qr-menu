@@ -93,8 +93,8 @@
     },
     "feedbackForm": "",
     "sheets": {
-      "urunler": "",
-      "kategoriler": ""
+      "urunler": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRyQgNtAJwVOm_NwlglaIByHP87L6dXbMds-bB9jXOiJCXBLJxnhLKpZMBfSAFfQg/pub?gid=1276228590&single=true&output=csv",
+      "kategoriler": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRyQgNtAJwVOm_NwlglaIByHP87L6dXbMds-bB9jXOiJCXBLJxnhLKpZMBfSAFfQg/pub?gid=902059568&single=true&output=csv"
     },
     "updated": "2026-11-17"
   },
