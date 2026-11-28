@@ -27,3 +27,10 @@ http://localhost:8137 adresinde görünür. (Python gerekir.)
 - Ürünü geçici olarak kaldırmak için: "available": false → "Tükendi" görünür.
 - Alerjen bilgisi girmek için: "allergens": ["gluten", "milk", "egg", "nuts", "fish", "soy", "sesame"]
   Alan hiç yazılmazsa menüde "personelimize danışın" notu çıkar.
+
+## Fiyatları Google E-Tablolar'dan yönetmek
+1. `Unpam_Menu_Tablosu.xlsx` dosyasını Google Drive'a yükle ve Google E-Tablolar olarak aç.
+2. Dosya → Paylaş → Web'de yayınla: "Urunler" sayfasını seç, biçim "Virgülle ayrılmış değerler (.csv)" → Yayınla → linki kopyala.
+3. Aynısını "Kategoriler" sayfası için yap.
+4. `menu.json` içinde `"sheets": {"urunler": "...", "kategoriler": "..."}` alanlarına iki linki yapıştır.
+Bundan sonra fiyatlar tablodan okunur; tabloya ulaşılamazsa menü `menu.json`'daki kopyadan açılır.

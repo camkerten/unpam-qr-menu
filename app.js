@@ -101,6 +101,18 @@ async function init() {
   if (window.MENU_DATA) state.data = window.MENU_DATA;
   else state.data = await (await fetch("menu.json", { cache: "no-cache" })).json();
 
+  // Google E-Tablolar bağlıysa ürünler ve fiyatlar oradan okunur.
+  // Okunamazsa (internet, hatalı link vb.) menu.json'daki son kopya yedek olarak kullanılır.
+  const sh = state.data.restaurant.sheets;
+  if (sh?.urunler && sh?.kategoriler) {
+    try {
+      const cats = await loadFromSheets(sh);
+      if (cats.length) state.data.categories = cats;
+    } catch (err) {
+      console.warn("Tablo okunamadı, menu.json yedeği kullanılıyor:", err);
+    }
+  }
+
   state.data.categories.forEach((cat) => {
     CATS[cat.id] = cat;
     cat.items.forEach((it) => (ITEMS[it.id] = { ...it, _cat: cat }));
@@ -143,6 +155,89 @@ function renderShell() {
   $("socials").innerHTML = ["facebook", "instagram", "x", "youtube"]
     .filter((k) => s[k]).map((k) => `<a href="${esc(s[k])}" target="_blank" rel="noopener" aria-label="${k}">${IC[k]}</a>`).join("");
   $("footNote").textContent = tx(r.notes);
+}
+
+// =====================================================================
+//  4b) Google E-Tablolar'dan okuma
+//  Tablo iki sayfadan oluşur: "Kategoriler" ve "Urunler".
+//  Her sayfa "Web'de yayınla → CSV" ile ayrı bir link verir.
+// =====================================================================
+async function fetchText(url, ms = 6000) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), ms);
+  try {
+    const res = await fetch(url, { signal: ctrl.signal, cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return await res.text();
+  } finally { clearTimeout(timer); }
+}
+
+// CSV'yi satır nesnelerine çevirir. Tırnak içindeki virgül ve satır sonlarını doğru okur.
+function parseCSV(text) {
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+      else if (c === '"') q = false;
+      else cell += c;
+    } else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(cell); rows.push(row); row = []; cell = "";
+    } else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  const head = (rows.shift() || []).map((h) => h.trim().toLowerCase());
+  return rows.filter((r) => r.some((v) => v.trim())).map((r) =>
+    Object.fromEntries(head.map((h, i) => [h, (r[i] ?? "").trim()])));
+}
+
+const TR_MAP = { ç: "c", ğ: "g", ı: "i", ö: "o", ş: "s", ü: "u", â: "a", İ: "i" };
+const slug = (s) => s.replace(/[çğıöşüâİ]/gi, (c) => TR_MAP[c.toLowerCase()] || TR_MAP[c] || c)
+  .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+// "1.000" → 1000, "250,50" → 250.5, "abc" → NaN
+const num = (v) => Number(String(v).replace(/\s|TL|₺/gi, "").replace(/\.(?=\d{3}(\D|$))/g, "").replace(",", "."));
+
+async function loadFromSheets(sh) {
+  const [catText, itemText] = await Promise.all([fetchText(sh.kategoriler), fetchText(sh.urunler)]);
+  const catRows = parseCSV(catText), itemRows = parseCSV(itemText);
+  if (!("kategori_id" in (catRows[0] || {})) || !("ad" in (itemRows[0] || {})))
+    throw new Error("Tablo başlıkları beklenen biçimde değil");
+
+  const cats = catRows
+    .filter((r) => r.kategori_id && r.ad)
+    .sort((a, b) => (num(a.sira) || 0) - (num(b.sira) || 0))
+    .map((r) => ({
+      id: r.kategori_id, name: { tr: r.ad }, image: r.foto || "",
+      ...(r.not ? { note: { tr: r.not } } : {}), items: []
+    }));
+  const byId = Object.fromEntries(cats.map((c) => [c.id, c]));
+  const used = new Set();
+
+  for (const r of itemRows) {
+    const cat = byId[r.kategori_id];
+    if (!cat || !r.ad || r.aktif?.toUpperCase() === "HAYIR") continue;   // gizli ya da eksik satır
+    const variants = r.secenekler ? r.secenekler.split(";").map((p) => {
+      const [k, v] = p.split("="); return { name: { tr: (k || "").trim() }, price: num(v) };
+    }).filter((v) => v.name.tr && Number.isFinite(v.price)) : [];
+    let price = num(r.fiyat);
+    if (!Number.isFinite(price) && variants.length) price = Math.min(...variants.map((v) => v.price));
+    if (!Number.isFinite(price)) continue;                               // fiyatı okunamayan satır atlanır
+    let id = r.urun_id || slug(r.ad), n = 2;
+    while (used.has(id)) id = (r.urun_id || slug(r.ad)) + "-" + n++;
+    used.add(id);
+    cat.items.push({
+      id, name: { tr: r.ad }, price,
+      ...(r.aciklama ? { desc: { tr: r.aciklama } } : {}),
+      ...(variants.length > 1 ? { variants } : {}),
+      ...(num(r.gram) > 0 ? { grams: num(r.gram) } : {}),
+      ...(r.et_kokeni ? { origin: { tr: r.et_kokeni } } : {}),
+      ...(r.foto ? { images: [r.foto] } : {})
+    });
+  }
+  return cats.filter((c) => c.items.length);
 }
 
 // =====================================================================
