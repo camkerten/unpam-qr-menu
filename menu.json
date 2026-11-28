@@ -91,7 +91,7 @@
       "tr": "Fiyatlarımıza KDV dahildir. Servis ücreti alınmaz. Kalite yönetimi ve gıda güvenliği önceliğimizdir.",
       "en": "All prices include VAT. No service charge. Quality management and food safety are our priority."
     },
-    "feedbackForm": "",
+    "feedbackForm": "https://docs.google.com/forms/d/e/1FAIpQLSedqKvlalDAfAD74GPA0gtMzYVNjrEVta3bkfzlwSvhD6VOpg/viewform",
     "sheets": {
       "urunler": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRyQgNtAJwVOm_NwlglaIByHP87L6dXbMds-bB9jXOiJCXBLJxnhLKpZMBfSAFfQg/pub?gid=1276228590&single=true&output=csv",
       "kategoriler": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRyQgNtAJwVOm_NwlglaIByHP87L6dXbMds-bB9jXOiJCXBLJxnhLKpZMBfSAFfQg/pub?gid=902059568&single=true&output=csv"
