@@ -34,3 +34,6 @@ http://localhost:8137 adresinde görünür. (Python gerekir.)
 3. Aynısını "Kategoriler" sayfası için yap.
 4. `menu.json` içinde `"sheets": {"urunler": "...", "kategoriler": "..."}` alanlarına iki linki yapıştır.
 Bundan sonra fiyatlar tablodan okunur; tabloya ulaşılamazsa menü `menu.json`'daki kopyadan açılır.
+
+## Kod güncellemesi sonrası
+`index.html` içindeki `app.js?v=5` ve `style.css?v=5` numarasını her kod değişikliğinde bir artırın; böylece telefonlar eski kopyayı önbellekten göstermez. (menu.json ve Google tablosu için gerekmez.)
