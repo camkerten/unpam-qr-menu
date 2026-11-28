@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ad2127">
+  <title>Menü</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== Sabit üst bar: menü düğmesi · logo · arama ===== -->
+  <header class="topbar">
+    <button class="tb-btn" id="menuBtn" aria-label="Menü">
+      <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M3 5h18v2.4H3zm0 5.8h12v2.4H3zm0 5.8h18V19H3z"/></svg>
+    </button>
+    <a href="#/" class="brand" id="brand"></a>
+    <button class="tb-btn" id="searchBtn" aria-label="Ara">
+      <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M10 3a7 7 0 1 0 4.3 12.5l5 5 1.7-1.7-5-5A7 7 0 0 0 10 3zm0 2.4a4.6 4.6 0 1 1 0 9.2 4.6 4.6 0 0 1 0-9.2z"/></svg>
+    </button>
+  </header>
+
+  <!-- ===== Arama çubuğu (üst barın altından açılır) ===== -->
+  <div class="searchbar" id="searchbar" hidden>
+    <input id="searchInput" type="search" autocomplete="off">
+    <button id="searchClose" aria-label="Kapat">✕</button>
+  </div>
+
+  <!-- ===== Yan menü (drawer) ===== -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <span id="drawerTitle"></span>
+      <button id="drawerClose" aria-label="Kapat">✕</button>
+    </div>
+    <nav id="drawerNav"></nav>
+    <div class="drawer-lang" id="drawerLang"></div>
+  </aside>
+
+  <!-- ===== Sayfalar buraya çizilir (router) ===== -->
+  <main id="view"></main>
+
+  <!-- ===== Kırmızı alt bilgi ===== -->
+  <footer class="footer">
+    <p id="footSocialTitle"></p>
+    <div class="socials" id="socials"></div>
+    <p class="foot-note" id="footNote"></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

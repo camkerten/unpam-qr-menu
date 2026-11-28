@@ -1,0 +1,4060 @@
+{
+  "restaurant": {
+    "name": "Unpam",
+    "logo": "img/logo-beyaz.png",
+    "brandColor": "#ad2127",
+    "phones": [
+      "+90 452 888 40 70",
+      "+90 452 225 40 70"
+    ],
+    "slides": [
+      {
+        "image": "img/cat-kahvalti.webp",
+        "caption": {
+          "tr": "Güne Başlayın"
+        },
+        "link": "kategori/gune-baslayin"
+      },
+      {
+        "image": "img/cat-serbetli-tatlilar.webp",
+        "caption": {
+          "tr": "Şerbetli Tatlı & Baklava"
+        },
+        "link": "kategori/serbetli-tatli-baklava"
+      },
+      {
+        "image": "img/cat-izgara-et.webp",
+        "caption": {
+          "tr": "Izgara Et"
+        },
+        "link": "kategori/izgara-et"
+      },
+      {
+        "image": "img/cat-pizzalar.webp",
+        "caption": {
+          "tr": "Pizzalar"
+        },
+        "link": "kategori/pizzalar"
+      },
+      {
+        "image": "img/cat-kremali-pastalar.webp",
+        "caption": {
+          "tr": "Kremalı Dilim Pastalar"
+        },
+        "link": "kategori/kremali-dilim-pastalar"
+      }
+    ],
+    "featured": [
+      "unpam-serpme-kahvalti-2-kisilik",
+      "kunefe-fistikli",
+      "fistikli-baklava",
+      "izgara-kofte",
+      "waffle",
+      "yoresel-hemsin-usulu-muhlama"
+    ],
+    "announcements": [],
+    "gallery": [
+      "img/cat-kahvalti.webp",
+      "img/baklava.webp",
+      "img/kunefe.webp",
+      "img/waffle.webp",
+      "img/cat-izgara-et.webp",
+      "img/cat-pizzalar.webp",
+      "img/cat-kremali-pastalar.webp",
+      "img/tiramisu.webp",
+      "img/cat-milkshake.webp"
+    ],
+    "branches": [
+      {
+        "name": {
+          "tr": "Merkez",
+          "en": "Main branch"
+        },
+        "address": "Yeni Mah. İsmetpaşa Cad. No: 43/A, Altınordu / Ordu"
+      },
+      {
+        "name": {
+          "tr": "Şube",
+          "en": "Branch"
+        },
+        "address": "Şarkiye Mah. Sırrıpaşa Cad. No: 124/A, Altınordu / Ordu"
+      }
+    ],
+    "contact": {
+      "whatsapp": ""
+    },
+    "social": {
+      "instagram": "https://instagram.com/unpamunlumamulleri",
+      "facebook": "https://facebook.com/unpamunlumamulleri"
+    },
+    "notes": {
+      "tr": "Fiyatlarımıza KDV dahildir. Servis ücreti alınmaz. Kalite yönetimi ve gıda güvenliği önceliğimizdir.",
+      "en": "All prices include VAT. No service charge. Quality management and food safety are our priority."
+    },
+    "feedbackForm": "",
+    "updated": "2026-11-17"
+  },
+  "categories": [
+    {
+      "id": "corbalar",
+      "name": {
+        "tr": "Çorbalar"
+      },
+      "image": "img/cat-corbalar.webp",
+      "items": [
+        {
+          "id": "mercimek-corbasi-fix",
+          "name": {
+            "tr": "Mercimek Çorbası (fix)"
+          },
+          "price": 160,
+          "images": [
+            "img/mercimek.webp"
+          ]
+        },
+        {
+          "id": "lahana-corbasi",
+          "name": {
+            "tr": "Lahana Çorbası"
+          },
+          "price": 140
+        },
+        {
+          "id": "sebze-corbasi",
+          "name": {
+            "tr": "Sebze Çorbası"
+          },
+          "price": 140
+        },
+        {
+          "id": "tavuk-suyu-corbasi",
+          "name": {
+            "tr": "Tavuk Suyu Çorbası"
+          },
+          "price": 170
+        },
+        {
+          "id": "et-yahni",
+          "name": {
+            "tr": "Et Yahni"
+          },
+          "price": 200
+        },
+        {
+          "id": "paca-fix",
+          "name": {
+            "tr": "Paça (fix)"
+          },
+          "price": 200
+        },
+        {
+          "id": "az-mercimek",
+          "name": {
+            "tr": "Az Mercimek"
+          },
+          "price": 100
+        },
+        {
+          "id": "az-tavuk-suyu",
+          "name": {
+            "tr": "Az Tavuk Suyu"
+          },
+          "price": 100
+        },
+        {
+          "id": "az-yahni",
+          "name": {
+            "tr": "Az Yahni"
+          },
+          "price": 120
+        },
+        {
+          "id": "az-kelle-paca",
+          "name": {
+            "tr": "Az Kelle Paça"
+          },
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "gune-baslayin",
+      "name": {
+        "tr": "Güne Başlayın"
+      },
+      "image": "img/cat-kahvalti.webp",
+      "items": [
+        {
+          "id": "az-kahvalti",
+          "name": {
+            "tr": "Az Kahvaltı"
+          },
+          "desc": {
+            "tr": "Beyaz Peynir, Dilim Kaşar, Siyah Zeytin, Yeşil Zeytin, Süzme Bal, Tereyağ, Domates, Salatalık, Kakaolu Fındık Ezmesi, 1 Fincan Çay"
+          },
+          "price": 260
+        },
+        {
+          "id": "sicak-kahvalti",
+          "name": {
+            "tr": "Sıcak Kahvaltı"
+          },
+          "desc": {
+            "tr": "Göz Yumurta, Domates, Salatalık, Hellim, Sosis, Patates Tava, 1 Fincan Çay"
+          },
+          "price": 320
+        },
+        {
+          "id": "unpam-klasik-kahvalti",
+          "name": {
+            "tr": "Unpam Klasik Kahvaltı"
+          },
+          "desc": {
+            "tr": "Beyaz Peynir, Dilim Kaşar, Tulum Peyniri, Krem Peynir, Yaprak Salam, Siyah Zeytin, Yeşil Zeytin, Süzme Bal, Tereyağ, Domates, Salatalık, Kakaolu Fındık Ezmesi, Dilim Helva, Haşlanmış Yumurta, 2 Fincan Çay"
+          },
+          "price": 350
+        },
+        {
+          "id": "unpam-serpme-kahvalti-2-kisilik",
+          "name": {
+            "tr": "Unpam Serpme Kahvaltı (2 Kişilik)"
+          },
+          "desc": {
+            "tr": "Beyaz Peynir, Dilim Kaşar, Tulum Peyniri, Krem Peynir, Dana Kavurma, Pastırma, Yaprak Salam, Siyah Zeytin, Yeşil Zeytin, Süzme Bal, Tereyağ, Domates, Salatalık, Kakaolu Fındık Ezmesi, Dilim Helva, Sahanda Yumurta, Dilim Su Böreği, Reçel, Patates Cips, Sınırsız Çay"
+          },
+          "price": 1000,
+          "images": [
+            "img/serpme.webp"
+          ]
+        },
+        {
+          "id": "peynir-tabagi",
+          "name": {
+            "tr": "Peynir Tabağı"
+          },
+          "price": 250
+        },
+        {
+          "id": "sogus-tabagi",
+          "name": {
+            "tr": "Söğüş Tabağı"
+          },
+          "price": 150
+        }
+      ]
+    },
+    {
+      "id": "omletler",
+      "name": {
+        "tr": "Omletler"
+      },
+      "image": "img/cat-omletler.webp",
+      "items": [
+        {
+          "id": "sahanda-yumurta",
+          "name": {
+            "tr": "Sahanda Yumurta"
+          },
+          "price": 220,
+          "images": [
+            "img/sahanda.webp"
+          ]
+        },
+        {
+          "id": "omlet-kasarli",
+          "name": {
+            "tr": "Omlet Kaşarlı"
+          },
+          "desc": {
+            "tr": "Kaşar peyniri, yanında domates ve salatalık"
+          },
+          "price": 260
+        },
+        {
+          "id": "omlet-sucuklu",
+          "name": {
+            "tr": "Omlet Sucuklu"
+          },
+          "desc": {
+            "tr": "Sucuk, kaşar, yanında domates ve salatalık"
+          },
+          "price": 300
+        },
+        {
+          "id": "omlet-sebzeli",
+          "name": {
+            "tr": "Omlet Sebzeli"
+          },
+          "price": 290
+        },
+        {
+          "id": "omlet-mantarli",
+          "name": {
+            "tr": "Omlet Mantarlı"
+          },
+          "desc": {
+            "tr": "Mantar, kaşar, yanında domates ve salatalık"
+          },
+          "price": 280
+        },
+        {
+          "id": "omlet-karisik",
+          "name": {
+            "tr": "Omlet Karışık"
+          },
+          "desc": {
+            "tr": "Kaşar, sucuk, biber, mantar, domates, salatalık"
+          },
+          "price": 340
+        },
+        {
+          "id": "sahanda-kavurmali-yumurta",
+          "name": {
+            "tr": "Sahanda Kavurmalı Yumurta"
+          },
+          "price": 360
+        },
+        {
+          "id": "sahanda-sucuklu-yumurta",
+          "name": {
+            "tr": "Sahanda Sucuklu Yumurta"
+          },
+          "price": 340,
+          "images": [
+            "img/sahanda-sucuklu.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sandvicler",
+      "name": {
+        "tr": "Sandviçler"
+      },
+      "image": "img/cat-sandvicler.webp",
+      "items": [
+        {
+          "id": "izgara-tavuk-sandvic",
+          "name": {
+            "tr": "Izgara Tavuk Sandviç"
+          },
+          "desc": {
+            "tr": "Marul, domates, ızgara tavuk, parmak patates"
+          },
+          "price": 280
+        },
+        {
+          "id": "ton-balikli-sandvic",
+          "name": {
+            "tr": "Ton Balıklı Sandviç"
+          },
+          "desc": {
+            "tr": "Marul, ton balığı, soğan, dilim siyah zeytin, yanında karışık yeşillik ile"
+          },
+          "price": 360
+        },
+        {
+          "id": "izmir-sandvic",
+          "name": {
+            "tr": "İzmir Sandviç"
+          },
+          "desc": {
+            "tr": "Sosis, Rus salatası, domates, patates cips, ketçap"
+          },
+          "price": 360
+        }
+      ]
+    },
+    {
+      "id": "menemen-cesitleri",
+      "name": {
+        "tr": "Menemen Çeşitleri"
+      },
+      "image": "img/cat-menemen.webp",
+      "items": [
+        {
+          "id": "sade-menemen",
+          "name": {
+            "tr": "Sade Menemen"
+          },
+          "price": 290,
+          "images": [
+            "img/menemen.webp"
+          ]
+        },
+        {
+          "id": "kavurmali-menemen",
+          "name": {
+            "tr": "Kavurmalı Menemen"
+          },
+          "price": 390
+        },
+        {
+          "id": "sucuklu-menemen",
+          "name": {
+            "tr": "Sucuklu Menemen"
+          },
+          "price": 370
+        },
+        {
+          "id": "kiymali-menemen",
+          "name": {
+            "tr": "Kıymalı Menemen"
+          },
+          "price": 360
+        },
+        {
+          "id": "kasarli-menemen",
+          "name": {
+            "tr": "Kaşarlı Menemen"
+          },
+          "price": 320
+        },
+        {
+          "id": "unpam-menemen",
+          "name": {
+            "tr": "Unpam Menemen"
+          },
+          "desc": {
+            "tr": "Dana kuşbaşı, sucuk, isteğe bağlı kaşar"
+          },
+          "price": 420
+        }
+      ]
+    },
+    {
+      "id": "muhlama",
+      "name": {
+        "tr": "Muhlama"
+      },
+      "image": "img/cat-muhlama.webp",
+      "items": [
+        {
+          "id": "yoresel-hemsin-usulu-muhlama",
+          "name": {
+            "tr": "Yöresel Hemşin Usulü Muhlama"
+          },
+          "desc": {
+            "tr": "Yöresel tereyağı, yöresel peynir"
+          },
+          "price": 350,
+          "images": [
+            "img/muhlama.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pogaca-simit",
+      "name": {
+        "tr": "Poğaça & Simit"
+      },
+      "image": "img/cat-pogaca-simit.webp",
+      "items": [
+        {
+          "id": "sade-pogaca",
+          "name": {
+            "tr": "Sade Poğaça"
+          },
+          "price": 25
+        },
+        {
+          "id": "icli-pogaca-cesitleri",
+          "name": {
+            "tr": "İçli Poğaça Çeşitleri"
+          },
+          "desc": {
+            "tr": "Peynirli, zeytinli, patatesli, kaşarlı, kıymalı"
+          },
+          "price": 30
+        },
+        {
+          "id": "simit-cesitleri",
+          "name": {
+            "tr": "Simit Çeşitleri"
+          },
+          "desc": {
+            "tr": "Kaşarlı, sucuklu, kıymalı, karışık"
+          },
+          "price": 30
+        },
+        {
+          "id": "sade-acma",
+          "name": {
+            "tr": "Sade Açma"
+          },
+          "price": 25
+        },
+        {
+          "id": "icli-acma-cesitleri",
+          "name": {
+            "tr": "İçli Açma Çeşitleri"
+          },
+          "desc": {
+            "tr": "Kıymalı, kaşarlı, patatesli, zeytinli, peynirli"
+          },
+          "price": 30
+        },
+        {
+          "id": "unpam-simit",
+          "name": {
+            "tr": "Unpam Simit"
+          },
+          "price": 25
+        },
+        {
+          "id": "labneli-pogaca",
+          "name": {
+            "tr": "Labneli Poğaça"
+          },
+          "price": 40
+        },
+        {
+          "id": "simit-spesiyal",
+          "name": {
+            "tr": "Simit Spesiyal"
+          },
+          "desc": {
+            "tr": "Kesilmiş simit üzerine sucuk, kaşar ve yumurta karmasıyla fırınlanması; siyah zeytin, domates, salatalık ve çay eşliğinde"
+          },
+          "price": 280
+        },
+        {
+          "id": "arasi-kasarli-simit",
+          "name": {
+            "tr": "Arası Kaşarlı Simit"
+          },
+          "price": 80
+        },
+        {
+          "id": "arasi-sucuklu-simit",
+          "name": {
+            "tr": "Arası Sucuklu Simit"
+          },
+          "price": 100
+        },
+        {
+          "id": "arasi-karisik-simit",
+          "name": {
+            "tr": "Arası Karışık Simit"
+          },
+          "price": 110
+        },
+        {
+          "id": "kruvasan",
+          "name": {
+            "tr": "Kruvasan"
+          },
+          "price": 100
+        },
+        {
+          "id": "dilim-pizza",
+          "name": {
+            "tr": "Dilim Pizza"
+          },
+          "price": 40
+        }
+      ]
+    },
+    {
+      "id": "soguk-sandvicler",
+      "name": {
+        "tr": "Soğuk Sandviçler"
+      },
+      "image": "img/cat-soguk-sandvicler.webp",
+      "items": [
+        {
+          "id": "kasarli-salamli",
+          "name": {
+            "tr": "Kaşarlı Salamlı"
+          },
+          "price": 70
+        },
+        {
+          "id": "beyaz-peynirli",
+          "name": {
+            "tr": "Beyaz Peynirli"
+          },
+          "price": 70
+        },
+        {
+          "id": "tahilli-beyaz-peynirli",
+          "name": {
+            "tr": "Tahıllı Beyaz Peynirli"
+          },
+          "price": 70
+        },
+        {
+          "id": "tahilli-kasarli",
+          "name": {
+            "tr": "Tahıllı Kaşarlı"
+          },
+          "price": 70
+        },
+        {
+          "id": "kepekli-beyaz-peynirli",
+          "name": {
+            "tr": "Kepekli Beyaz Peynirli"
+          },
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "borek-cesitleri",
+      "name": {
+        "tr": "Börek Çeşitleri"
+      },
+      "image": "img/cat-borek.webp",
+      "items": [
+        {
+          "id": "talas-boregi",
+          "name": {
+            "tr": "Talaş Böreği"
+          },
+          "desc": {
+            "tr": "1 adet. Peynirli, sosisli, patatesli, kıymalı"
+          },
+          "price": 40
+        },
+        {
+          "id": "su-boregi",
+          "name": {
+            "tr": "Su Böreği"
+          },
+          "desc": {
+            "tr": "250 gr"
+          },
+          "price": 180,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon"
+              },
+              "price": 250
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon"
+              },
+              "price": 180
+            }
+          ],
+          "images": [
+            "img/su-boregi.webp"
+          ]
+        },
+        {
+          "id": "peynirli-kol-boregi",
+          "name": {
+            "tr": "Peynirli Kol Böreği"
+          },
+          "desc": {
+            "tr": "250 gr"
+          },
+          "price": 180,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon"
+              },
+              "price": 250
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon"
+              },
+              "price": 180
+            }
+          ]
+        },
+        {
+          "id": "kiymali-kol-boregi",
+          "name": {
+            "tr": "Kıymalı Kol Böreği"
+          },
+          "desc": {
+            "tr": "250 gr"
+          },
+          "price": 180,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon"
+              },
+              "price": 250
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon"
+              },
+              "price": 180
+            }
+          ]
+        },
+        {
+          "id": "krep-porsiyon",
+          "name": {
+            "tr": "Krep Porsiyon"
+          },
+          "desc": {
+            "tr": "4 adet porsiyon. Kuşbaşı, mantar, kaşarlı"
+          },
+          "price": 180,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon"
+              },
+              "price": 250
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon"
+              },
+              "price": 180
+            }
+          ]
+        },
+        {
+          "id": "sigara-boregi-cesitleri",
+          "name": {
+            "tr": "Sigara Böreği Çeşitleri"
+          },
+          "desc": {
+            "tr": "8 adet porsiyon. Beyaz peynir, kuşbaşı, kıyma, ıspanak, patatesli"
+          },
+          "price": 150,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon"
+              },
+              "price": 230
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon"
+              },
+              "price": 150
+            }
+          ]
+        },
+        {
+          "id": "gul-boregi",
+          "name": {
+            "tr": "Gül Böreği"
+          },
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": "gozleme-cesitleri",
+      "name": {
+        "tr": "Gözleme Çeşitleri"
+      },
+      "image": "img/cat-gozleme.webp",
+      "items": [
+        {
+          "id": "peynirli-gozleme",
+          "name": {
+            "tr": "Peynirli Gözleme"
+          },
+          "desc": {
+            "tr": "Domates, salatalık, zeytin ve çay eşliğinde"
+          },
+          "price": 360
+        },
+        {
+          "id": "patatesli-gozleme",
+          "name": {
+            "tr": "Patatesli Gözleme"
+          },
+          "desc": {
+            "tr": "Domates, salatalık, zeytin ve çay eşliğinde"
+          },
+          "price": 360
+        },
+        {
+          "id": "kiymali-gozleme",
+          "name": {
+            "tr": "Kıymalı Gözleme"
+          },
+          "desc": {
+            "tr": "Domates, salatalık, zeytin ve çay eşliğinde"
+          },
+          "price": 400
+        }
+      ]
+    },
+    {
+      "id": "atistirmaliklar",
+      "name": {
+        "tr": "Atıştırmalıklar"
+      },
+      "image": "img/cat-atistirmaliklar.webp",
+      "items": [
+        {
+          "id": "parmak-patates",
+          "name": {
+            "tr": "Parmak Patates"
+          },
+          "desc": {
+            "tr": "Yanında kokteyl sos ile"
+          },
+          "price": 215
+        },
+        {
+          "id": "elma-patates",
+          "name": {
+            "tr": "Elma Patates"
+          },
+          "desc": {
+            "tr": "Yanında kokteyl sos ile"
+          },
+          "price": 220
+        },
+        {
+          "id": "sogan-halkasi",
+          "name": {
+            "tr": "Soğan Halkası"
+          },
+          "desc": {
+            "tr": "8 tane soğan halkası, parmak patates ve sos ile"
+          },
+          "price": 260
+        },
+        {
+          "id": "atistirma-tabagi",
+          "name": {
+            "tr": "Atıştırma Tabağı"
+          },
+          "desc": {
+            "tr": "Soğan halkası, çıtır tavuk, mozzarella stick, sigara böreği, sosis, elma patates ve sos ile"
+          },
+          "price": 400
+        },
+        {
+          "id": "sosis-tabagi",
+          "name": {
+            "tr": "Sosis Tabağı"
+          },
+          "desc": {
+            "tr": "8 tane sosis, parmak patates ve tatlı BBQ sos ile"
+          },
+          "price": 380
+        }
+      ]
+    },
+    {
+      "id": "tostlar",
+      "name": {
+        "tr": "Tostlar"
+      },
+      "image": "img/cat-tostlar.webp",
+      "items": [
+        {
+          "id": "kasarli-tost",
+          "name": {
+            "tr": "Kaşarlı Tost"
+          },
+          "price": 250,
+          "images": [
+            "img/kasarli-tost.webp"
+          ]
+        },
+        {
+          "id": "sucuklu-tost",
+          "name": {
+            "tr": "Sucuklu Tost"
+          },
+          "price": 270
+        },
+        {
+          "id": "unpam-tost",
+          "name": {
+            "tr": "Unpam Tost"
+          },
+          "desc": {
+            "tr": "Sucuk, kaşar"
+          },
+          "price": 280
+        },
+        {
+          "id": "tost-menu",
+          "name": {
+            "tr": "Tost Menü"
+          },
+          "desc": {
+            "tr": "Cips, özel sos ve çay ile servis edilir"
+          },
+          "price": 340
+        },
+        {
+          "id": "yengen-tost",
+          "name": {
+            "tr": "Yengen Tost"
+          },
+          "desc": {
+            "tr": "Domates, turşu, sucuk, kaşar"
+          },
+          "price": 290
+        },
+        {
+          "id": "yengen-tost-menu",
+          "name": {
+            "tr": "Yengen Tost Menü"
+          },
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": "burgerler",
+      "name": {
+        "tr": "Burgerler"
+      },
+      "image": "img/cat-burgerler.webp",
+      "items": [
+        {
+          "id": "hamburger",
+          "name": {
+            "tr": "Hamburger"
+          },
+          "desc": {
+            "tr": "Hamburger eti, domates, turşu, patates ve sos ile"
+          },
+          "price": 240,
+          "grams": 90
+        },
+        {
+          "id": "hamburger-menu",
+          "name": {
+            "tr": "Hamburger Menü"
+          },
+          "desc": {
+            "tr": "Hamburger köftesi, domates, turşu, cips, kola"
+          },
+          "price": 400,
+          "grams": 90
+        },
+        {
+          "id": "cheeseburger",
+          "name": {
+            "tr": "Cheeseburger"
+          },
+          "desc": {
+            "tr": "Hamburger eti, cheddar peyniri, domates, marul, turşu, patates ve sos ile"
+          },
+          "price": 300,
+          "grams": 90
+        },
+        {
+          "id": "cheeseburger-menu",
+          "name": {
+            "tr": "Cheeseburger Menü"
+          },
+          "price": 420
+        },
+        {
+          "id": "chicken-burger",
+          "name": {
+            "tr": "Chicken Burger"
+          },
+          "desc": {
+            "tr": "Tavuk köfte, domates, turşu ile"
+          },
+          "price": 220,
+          "grams": 90
+        },
+        {
+          "id": "chicken-burger-menu",
+          "name": {
+            "tr": "Chicken Burger Menü"
+          },
+          "price": 360
+        },
+        {
+          "id": "unpam-burger",
+          "name": {
+            "tr": "Unpam Burger"
+          },
+          "desc": {
+            "tr": "Hamburger eti, cheddar peyniri, turşu, marul, domates, patates ve cips eşliğinde"
+          },
+          "price": 350,
+          "grams": 100
+        },
+        {
+          "id": "acili-meksika-burger",
+          "name": {
+            "tr": "Acılı Meksika Burger"
+          },
+          "desc": {
+            "tr": "Sote antrikot parçaları, jalapeno biber, kibrit patates ve sos ile"
+          },
+          "price": 450,
+          "grams": 90
+        },
+        {
+          "id": "mix-burger",
+          "name": {
+            "tr": "Mix Burger"
+          },
+          "price": 480,
+          "grams": 100
+        }
+      ]
+    },
+    {
+      "id": "wrap",
+      "name": {
+        "tr": "Wrap"
+      },
+      "image": "img/cat-wrap.webp",
+      "items": [
+        {
+          "id": "tavuk-wrap",
+          "name": {
+            "tr": "Tavuk Wrap"
+          },
+          "desc": {
+            "tr": "Jülyen tavuk dilimleri, renkli biberler, mantar, peynir, parmak patates ve BBQ sos ile"
+          },
+          "price": 360,
+          "grams": 100
+        },
+        {
+          "id": "et-wrap",
+          "name": {
+            "tr": "Et Wrap"
+          },
+          "desc": {
+            "tr": "Antrikot dilimleri, renkli biberler, mantar, soğan, peynir, parmak patates ve BBQ sos ile"
+          },
+          "price": 480,
+          "grams": 100
+        }
+      ]
+    },
+    {
+      "id": "salatalar",
+      "name": {
+        "tr": "Salatalar"
+      },
+      "image": "img/cat-salatalar.webp",
+      "items": [
+        {
+          "id": "hellim-salata",
+          "name": {
+            "tr": "Hellim Salata"
+          },
+          "desc": {
+            "tr": "Karışık yeşillik, domates, salatalık, mısır, zeytin, hellim peyniri, köz biber, yağ limon sos ile"
+          },
+          "price": 345
+        },
+        {
+          "id": "citir-tavuk-salata",
+          "name": {
+            "tr": "Çıtır Tavuk Salata"
+          },
+          "desc": {
+            "tr": "Karışık yeşillik, domates, salatalık, mısır, zeytin, çıtır tavuk parçaları, kokteyl sos ile"
+          },
+          "price": 380
+        },
+        {
+          "id": "izgara-tavuk-salata",
+          "name": {
+            "tr": "Izgara Tavuk Salata"
+          },
+          "desc": {
+            "tr": "Karışık yeşillik, domates, salatalık, mısır, siyah zeytin, ızgara tavuk ve kokteyl sos ile"
+          },
+          "price": 380
+        },
+        {
+          "id": "ton-baligi-salata",
+          "name": {
+            "tr": "Ton Balığı Salata"
+          },
+          "desc": {
+            "tr": "Karışık yeşillik, domates, salatalık, mısır, siyah zeytin, ton balığı, soğan, dereotu ve yağ limon sos ile"
+          },
+          "price": 410
+        },
+        {
+          "id": "coban-salata",
+          "name": {
+            "tr": "Çoban Salata"
+          },
+          "desc": {
+            "tr": "Karışık yeşillik, ince kıyım çoban salata, domates, salatalık, soğan, sivri biber ile"
+          },
+          "price": 250,
+          "images": [
+            "img/coban.webp"
+          ]
+        },
+        {
+          "id": "sezar-salata",
+          "name": {
+            "tr": "Sezar Salata"
+          },
+          "desc": {
+            "tr": "Göbek dilimleri, ızgara tavuk parçaları, kruton ekmek, ızgara tavuk dilimleri, toz parmesan, sezar sosu ile"
+          },
+          "price": 380
+        },
+        {
+          "id": "akdeniz-salata",
+          "name": {
+            "tr": "Akdeniz Salata"
+          },
+          "desc": {
+            "tr": "Karışık yeşillik, domates, salatalık, mısır, siyah zeytin, üzerine nane, maydanoz, beyaz peynir"
+          },
+          "price": 320
+        },
+        {
+          "id": "ordovr-tabagi",
+          "name": {
+            "tr": "Ordövr Tabağı"
+          },
+          "desc": {
+            "tr": "Soğuk meze tabağı"
+          },
+          "price": 340
+        },
+        {
+          "id": "sefin-salatasi",
+          "name": {
+            "tr": "Şefin Salatası"
+          },
+          "desc": {
+            "tr": "Akdeniz yeşillikleri, kaşar, salam, mısır, zeytin"
+          },
+          "price": 320
+        },
+        {
+          "id": "mevsim-salatasi",
+          "name": {
+            "tr": "Mevsim Salatası"
+          },
+          "price": 250
+        }
+      ]
+    },
+    {
+      "id": "makarnalar",
+      "name": {
+        "tr": "Makarnalar"
+      },
+      "image": "img/cat-makarnalar.webp",
+      "items": [
+        {
+          "id": "penne-arabiata",
+          "name": {
+            "tr": "Penne Arabiata"
+          },
+          "desc": {
+            "tr": "Domates sos, dilim siyah zeytin, sarımsak yağ, acı sos, toz parmesan"
+          },
+          "price": 360,
+          "grams": 220
+        },
+        {
+          "id": "penne-alfredo",
+          "name": {
+            "tr": "Penne Alfredo"
+          },
+          "desc": {
+            "tr": "Jülyen tavuk, renkli biberler, mantar, penne, krema, toz parmesan ile"
+          },
+          "price": 360
+        },
+        {
+          "id": "spaghetti-bolonez",
+          "name": {
+            "tr": "Spaghetti Bolonez"
+          },
+          "desc": {
+            "tr": "Bolonez sos spaghetti, sarımsak yağ, toz parmesan ile"
+          },
+          "price": 360,
+          "grams": 220
+        },
+        {
+          "id": "acili-spaghetti",
+          "name": {
+            "tr": "Acılı Spaghetti"
+          },
+          "desc": {
+            "tr": "Misket köfte, renkli biberler, domates sos, acı sos, mantar, jalapeno biber, toz parmesan ile"
+          },
+          "price": 360,
+          "grams": 220
+        },
+        {
+          "id": "mantarli-tortellini",
+          "name": {
+            "tr": "Mantarlı Tortellini"
+          },
+          "desc": {
+            "tr": "Sote mantar, pesto sos, tortellini, krema, toz parmesan ile fesleğen yaprağı"
+          },
+          "price": 360,
+          "grams": 220
+        },
+        {
+          "id": "fettucini-al-pesto",
+          "name": {
+            "tr": "Fettucini Al Pesto"
+          },
+          "desc": {
+            "tr": "Parmesanlı tavuk dilimleri, fettucini, krema, pesto sos, dilimlenmiş zeytin ve toz parmesan ile"
+          },
+          "price": 360,
+          "grams": 220
+        }
+      ]
+    },
+    {
+      "id": "mantilar",
+      "name": {
+        "tr": "Mantılar"
+      },
+      "image": "",
+      "items": [
+        {
+          "id": "sefin-citir-mantisi",
+          "name": {
+            "tr": "Şefin Çıtır Mantısı"
+          },
+          "desc": {
+            "tr": "Özel sos eşliğinde. Çıtır mantı, yoğurt, acı yağ, sarımsak yağ, nane, toz kırmızı biber, dereotu"
+          },
+          "price": 400,
+          "grams": 160
+        },
+        {
+          "id": "manti",
+          "name": {
+            "tr": "Mantı"
+          },
+          "desc": {
+            "tr": "Mantı, yoğurt, acı yağ, sarımsak yağ, nane, dereotu, toz kırmızı biber"
+          },
+          "price": 320,
+          "grams": 160
+        }
+      ]
+    },
+    {
+      "id": "tava-yemekleri-kirmizi-et",
+      "name": {
+        "tr": "Tava Yemekleri (Kırmızı Et)"
+      },
+      "image": "img/cat-tava-kirmizi-et.webp",
+      "items": [
+        {
+          "id": "guvecte-soslu-kofte",
+          "name": {
+            "tr": "Güveçte Soslu Köfte"
+          },
+          "desc": {
+            "tr": "5 adet. Sarımsak, biber, domates sos ile"
+          },
+          "price": 450,
+          "grams": 175,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "et-sote",
+          "name": {
+            "tr": "Et Sote"
+          },
+          "desc": {
+            "tr": "İsteğe bağlı kaşarlı - mantarlı"
+          },
+          "price": 520,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "coban-kavurma",
+          "name": {
+            "tr": "Çoban Kavurma"
+          },
+          "desc": {
+            "tr": "Dana et, soğan, biber, sarımsak, mantar, domates"
+          },
+          "price": 520,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "julyen-et",
+          "name": {
+            "tr": "Jülyen Et"
+          },
+          "desc": {
+            "tr": "Jülyen antrikot dilimleri, renkli biberler, mantar, soya sos, yanında fettucini ve patates ile"
+          },
+          "price": 550,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "guvecte-et-sote",
+          "name": {
+            "tr": "Güveçte Et Sote"
+          },
+          "desc": {
+            "tr": "Sote antrikot dilimleri, renkli biberler, mantar, soya sos, soğan, domates, kekik, pul biber"
+          },
+          "price": 550,
+          "origin": {
+            "tr": "Dana"
+          },
+          "images": [
+            "img/guvecte-et-sote.webp"
+          ]
+        },
+        {
+          "id": "et-sac-kavurma",
+          "name": {
+            "tr": "Et Sac Kavurma"
+          },
+          "desc": {
+            "tr": "Sote antrikot dilimleri, renkli biberler, mantar, soya sos, soğan, domates, kekik, pul biber"
+          },
+          "price": 600,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "et-fajita",
+          "name": {
+            "tr": "Et Fajita"
+          },
+          "desc": {
+            "tr": "Mantar, krema, kırmızı biber, yeşil biber, soğan, soya sos ve dip sos eşliğinde"
+          },
+          "price": 600,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "unpam-kebap",
+          "name": {
+            "tr": "Unpam Kebap"
+          },
+          "desc": {
+            "tr": "Altında tereyağlı tırnak pide, üstünde bonfile parçaları ve enfes sos ile sunulur. Yanında yoğurt, pilav ve köz biber ile servis edilir"
+          },
+          "price": 650,
+          "origin": {
+            "tr": "Dana"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tava-yemekleri-beyaz-et",
+      "name": {
+        "tr": "Tava Yemekleri (Beyaz Et)"
+      },
+      "image": "img/cat-tava-beyaz-et.webp",
+      "items": [
+        {
+          "id": "julyen-tavuk",
+          "name": {
+            "tr": "Jülyen Tavuk"
+          },
+          "desc": {
+            "tr": "Jülyen tavuk, renkli biberler, mantar, fettucini ve patates ile servis"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "tavuk-sote",
+          "name": {
+            "tr": "Tavuk Sote"
+          },
+          "desc": {
+            "tr": "Sote tavuk dilimleri, biberler, mantar, domates, soğan, kekik ve pul biber"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "kori-soslu-tavuk",
+          "name": {
+            "tr": "Köri Soslu Tavuk"
+          },
+          "desc": {
+            "tr": "Tavuk dilimleri, renkli biberler, mantar, krema, köri sos, pilav ile servis"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "soya-soslu-tavuk",
+          "name": {
+            "tr": "Soya Soslu Tavuk"
+          },
+          "desc": {
+            "tr": "Tavuk dilimleri, renkli biberler, mantarlar, soya sos, krema, pilav ile servis"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "tavuk-sinitzel",
+          "name": {
+            "tr": "Tavuk Şinitzel"
+          },
+          "desc": {
+            "tr": "Panko un, pane harcı, yumurta"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "tavuk-fajita",
+          "name": {
+            "tr": "Tavuk Fajita"
+          },
+          "desc": {
+            "tr": "Mantar, krema, kırmızı biber, yeşil biber, soğan, soya sos ve dip sos eşliğinde"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "tavuk-sac-kavurma",
+          "name": {
+            "tr": "Tavuk Sac Kavurma"
+          },
+          "desc": {
+            "tr": "Sote tavuk dilimleri, renkli biberler, mantar, domates, soğan, kekik ve pul biber"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "guvecte-tavuk",
+          "name": {
+            "tr": "Güveçte Tavuk"
+          },
+          "desc": {
+            "tr": "Sote tavuk parçaları, renkli biberler, mantar, domates, soğan, güveçte üzerine kaşar ile"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "teriyaki-soslu-tavuk",
+          "name": {
+            "tr": "Teriyaki Soslu Tavuk"
+          },
+          "desc": {
+            "tr": "Yaprak doğranmış piliç, mantar, şerit sebze ve teriyaki sos ile"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "tatli-eksi-soslu-tavuk",
+          "name": {
+            "tr": "Tatlı Ekşi Soslu Tavuk"
+          },
+          "desc": {
+            "tr": "Tatlı ekşi soslu küp şeklinde doğranmış piliç, Kaliforniya sebzeler ve şefin sunumu ile"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "barbeku-soslu-tavuk",
+          "name": {
+            "tr": "Barbekü Soslu Tavuk"
+          },
+          "desc": {
+            "tr": "Küp şeklinde doğranmış piliç, mantar, soğan ve barbekü sos ile"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "besamel-soslu-pilic",
+          "name": {
+            "tr": "Beşamel Soslu Piliç"
+          },
+          "desc": {
+            "tr": "Taze baharatlarla marine edilen piliç üzerinde beşamel sos ve yanında şefin garnitürü ile servis edilir"
+          },
+          "price": 430,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        }
+      ]
+    },
+    {
+      "id": "izgara-et",
+      "name": {
+        "tr": "Izgara Et"
+      },
+      "image": "img/cat-izgara-et.webp",
+      "note": {
+        "tr": "Etinizin pişme derecesini görevliye belirtiniz."
+      },
+      "items": [
+        {
+          "id": "izgara-kofte",
+          "name": {
+            "tr": "Izgara Köfte"
+          },
+          "desc": {
+            "tr": "Köfte, köz biber, domates, yanında yeşillik, pilav ve patates ile servis"
+          },
+          "price": 460,
+          "origin": {
+            "tr": "Dana"
+          },
+          "images": [
+            "img/izgara-kofte.webp"
+          ]
+        },
+        {
+          "id": "kasarli-kofte",
+          "name": {
+            "tr": "Kaşarlı Köfte"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 490,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "dana-biftek",
+          "name": {
+            "tr": "Dana Biftek"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 600,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "izgara-kofte-menu",
+          "name": {
+            "tr": "Izgara Köfte Menü"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde, cips ve kola ile"
+          },
+          "price": 570,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "et-sis-menu",
+          "name": {
+            "tr": "Et Şiş Menü"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde, cips ve kola ile"
+          },
+          "price": 600,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "karisik-izgara-3-cesit",
+          "name": {
+            "tr": "Karışık Izgara (3 Çeşit)"
+          },
+          "desc": {
+            "tr": "Dana şiş, tavuk şiş, köfte, garnitürler eşliğinde"
+          },
+          "price": 550,
+          "origin": {
+            "tr": "Dana, Kanatlı"
+          }
+        },
+        {
+          "id": "unpam-izgara-5-cesit",
+          "name": {
+            "tr": "Unpam Izgara (5 Çeşit)"
+          },
+          "desc": {
+            "tr": "Dana şiş, tavuk şiş, köfte, dana biftek, tavuk bonfile ve garnitürler eşliğinde"
+          },
+          "price": 750,
+          "origin": {
+            "tr": "Dana, Kanatlı"
+          }
+        },
+        {
+          "id": "unpam-spesyel-tepsi-4-kisilik",
+          "name": {
+            "tr": "Unpam Spesyel Tepsi (4 Kişilik)"
+          },
+          "desc": {
+            "tr": "Dana şiş, tavuk şiş, köfte, dana biftek, kanat, tavuk bonfile ve garnitürler eşliğinde"
+          },
+          "price": 2600,
+          "origin": {
+            "tr": "Dana, Kanatlı"
+          }
+        },
+        {
+          "id": "et-sis-izgara",
+          "name": {
+            "tr": "Et Şiş Izgara"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 550,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "lokum-bonfile",
+          "name": {
+            "tr": "Lokum Bonfile"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 680,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "mantar-kasarli-bonfile",
+          "name": {
+            "tr": "Mantar Kaşarlı Bonfile"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 680,
+          "origin": {
+            "tr": "Dana"
+          }
+        },
+        {
+          "id": "domates-soslu-bonfile",
+          "name": {
+            "tr": "Domates Soslu Bonfile"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 680,
+          "origin": {
+            "tr": "Dana"
+          }
+        }
+      ]
+    },
+    {
+      "id": "izgara-tavuk",
+      "name": {
+        "tr": "Izgara Tavuk"
+      },
+      "image": "img/cat-izgara-tavuk.webp",
+      "items": [
+        {
+          "id": "pilic-bonfile",
+          "name": {
+            "tr": "Piliç Bonfile"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 410,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "pilic-sis-izgara",
+          "name": {
+            "tr": "Piliç Şiş Izgara"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 410,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "pilic-biftek",
+          "name": {
+            "tr": "Piliç Biftek"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 410,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "pilic-pirzola",
+          "name": {
+            "tr": "Piliç Pirzola"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 410,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "pilic-sarma",
+          "name": {
+            "tr": "Piliç Sarma"
+          },
+          "price": 410,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "pilic-kanat-izgara",
+          "name": {
+            "tr": "Piliç Kanat Izgara"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde"
+          },
+          "price": 460,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "pilic-sis-menu",
+          "name": {
+            "tr": "Piliç Şiş Menü"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde, cips ve kola ile"
+          },
+          "price": 470,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        },
+        {
+          "id": "kanat-sis-menu",
+          "name": {
+            "tr": "Kanat Şiş Menü"
+          },
+          "desc": {
+            "tr": "Şefin özel sunumu ve garnitürler eşliğinde, cips ve kola ile"
+          },
+          "price": 500,
+          "origin": {
+            "tr": "Kanatlı"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pizzalar",
+      "name": {
+        "tr": "Pizzalar"
+      },
+      "image": "img/cat-pizzalar.webp",
+      "items": [
+        {
+          "id": "margarita-pizza",
+          "name": {
+            "tr": "Margarita Pizza"
+          },
+          "desc": {
+            "tr": "Kaşar ve domates sevenlere"
+          },
+          "price": 280,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 280
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 350
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 440
+            }
+          ]
+        },
+        {
+          "id": "vejetaryen-pizza",
+          "name": {
+            "tr": "Vejetaryen Pizza"
+          },
+          "desc": {
+            "tr": "Kaşar, domates, biber, siyah zeytin, yeşil zeytin, kekik ve isteğe bağlı mantar"
+          },
+          "price": 310,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 310
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 400
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 485
+            }
+          ]
+        },
+        {
+          "id": "napolitan-pizza",
+          "name": {
+            "tr": "Napolitan Pizza"
+          },
+          "desc": {
+            "tr": "Kaşar, sosis, salam, mantar, biber, siyah zeytin ve domates sevenlere"
+          },
+          "price": 310,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 310
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 410
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 530
+            }
+          ]
+        },
+        {
+          "id": "ton-balikli-pizza",
+          "name": {
+            "tr": "Ton Balıklı Pizza"
+          },
+          "desc": {
+            "tr": "Kaşar, ton balığı, mısır, soğan, domates, biber, mantar, dilim siyah zeytin, kekik"
+          },
+          "price": 310,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 310
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 475
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 550
+            }
+          ]
+        },
+        {
+          "id": "tavuklu-sezar-pizza",
+          "name": {
+            "tr": "Tavuklu Sezar Pizza"
+          },
+          "desc": {
+            "tr": "Kaşar, ızgara tavuk üzerine taze marul yaprakları ve sezar sos eşliğinde"
+          },
+          "price": 340,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 340
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 450
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 560
+            }
+          ]
+        },
+        {
+          "id": "kavurmali-mantarli-pizza",
+          "name": {
+            "tr": "Kavurmalı Mantarlı Pizza"
+          },
+          "desc": {
+            "tr": "Kaşar, kavurma, mısır, soğan, domates, biber, mantar, dilim siyah zeytin, kekik"
+          },
+          "price": 360,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 360
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 500
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 650
+            }
+          ]
+        },
+        {
+          "id": "unpam-special-pizza",
+          "name": {
+            "tr": "Unpam Special Pizza"
+          },
+          "desc": {
+            "tr": "Kaşar, sosis, salam, sucuk, beyaz peynir, mısır, domates, mantar, dilim siyah zeytin, yeşil zeytin, kekik, biber"
+          },
+          "price": 360,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 360
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 450
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 600
+            }
+          ],
+          "images": [
+            "img/pizza.webp"
+          ]
+        },
+        {
+          "id": "pizza-menu",
+          "name": {
+            "tr": "Pizza Menü"
+          },
+          "desc": {
+            "tr": "Cips ve kola ilaveli"
+          },
+          "price": 600,
+          "variants": [
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 600
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 700
+            }
+          ]
+        },
+        {
+          "id": "steak-pizza",
+          "name": {
+            "tr": "Steak Pizza"
+          },
+          "desc": {
+            "tr": "Domates sos, mozzarella peyniri, antrikot dilimleri, renkli biberler, mantar, jalapeno biberi"
+          },
+          "price": 360,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 360
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 500
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 650
+            }
+          ]
+        },
+        {
+          "id": "alaturka-pizza",
+          "name": {
+            "tr": "Alaturka Pizza"
+          },
+          "desc": {
+            "tr": "Domates sos, mozzarella peyniri, sucuk"
+          },
+          "price": 310,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 310
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 425
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 560
+            }
+          ]
+        },
+        {
+          "id": "milano-pizza",
+          "name": {
+            "tr": "Milano Pizza"
+          },
+          "desc": {
+            "tr": "Kaşar, sosis, salam, mantar, biber, domates, siyah zeytin"
+          },
+          "price": 310,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 310
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 475
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 560
+            }
+          ]
+        },
+        {
+          "id": "ispanakli-pizza",
+          "name": {
+            "tr": "Ispanaklı Pizza"
+          },
+          "desc": {
+            "tr": "Krema sos, mozzarella peyniri, sote ıspanak, beyaz peynir"
+          },
+          "price": 310,
+          "variants": [
+            {
+              "name": {
+                "tr": "Küçük"
+              },
+              "price": 310
+            },
+            {
+              "name": {
+                "tr": "Orta"
+              },
+              "price": 425
+            },
+            {
+              "name": {
+                "tr": "Büyük"
+              },
+              "price": 560
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cocuk-menu",
+      "name": {
+        "tr": "Çocuk Menü"
+      },
+      "image": "img/cat-cocuk-menu.webp",
+      "items": [
+        {
+          "id": "mini-atistirmalik",
+          "name": {
+            "tr": "Mini Atıştırmalık"
+          },
+          "desc": {
+            "tr": "Parmak patates, sosis, tavuk parçaları, soğan halkaları ve sos ile"
+          },
+          "price": 320
+        },
+        {
+          "id": "cocuk-hamburger-menu",
+          "name": {
+            "tr": "Çocuk Hamburger Menü"
+          },
+          "desc": {
+            "tr": "Cips, ayran veya mini meyve suyu ile"
+          },
+          "price": 320
+        },
+        {
+          "id": "cocuk-kofte-menu",
+          "name": {
+            "tr": "Çocuk Köfte Menü"
+          },
+          "desc": {
+            "tr": "Köfte, patates cips, pilav, ayran veya mini meyve suyu"
+          },
+          "price": 320,
+          "images": [
+            "img/cocuk-kofte.webp"
+          ]
+        },
+        {
+          "id": "citir-tavuk-menu",
+          "name": {
+            "tr": "Çıtır Tavuk Menü"
+          },
+          "desc": {
+            "tr": "Çıtır tavuk parçaları, patates cips, pilav, ayran veya mini meyve suyu"
+          },
+          "price": 320
+        }
+      ]
+    },
+    {
+      "id": "dondurma-cesitleri",
+      "name": {
+        "tr": "Dondurma Çeşitleri"
+      },
+      "image": "img/cat-dondurma.webp",
+      "note": {
+        "tr": "Az porsiyon 3 top, tam porsiyon 5 top."
+      },
+      "items": [
+        {
+          "id": "az-porsiyon-karisik-dondurma",
+          "name": {
+            "tr": "Az Porsiyon Karışık Dondurma"
+          },
+          "desc": {
+            "tr": "3 top"
+          },
+          "price": 170
+        },
+        {
+          "id": "dubai-dondurma",
+          "name": {
+            "tr": "Dubai Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "ahududulu-dondurma",
+          "name": {
+            "tr": "Ahududulu Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "yaban-mersinli-dondurma",
+          "name": {
+            "tr": "Yaban Mersinli Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "sade-dondurma",
+          "name": {
+            "tr": "Sade Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "cikolatali-dondurma",
+          "name": {
+            "tr": "Çikolatalı Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "karamelli-dondurma",
+          "name": {
+            "tr": "Karamelli Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "fistikli-dondurma",
+          "name": {
+            "tr": "Fıstıklı Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "cilekli-dondurma",
+          "name": {
+            "tr": "Çilekli Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "findikli-dondurma",
+          "name": {
+            "tr": "Fındıklı Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "limonlu-dondurma",
+          "name": {
+            "tr": "Limonlu Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "visneli-dondurma",
+          "name": {
+            "tr": "Vişneli Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "muzlu-dondurma",
+          "name": {
+            "tr": "Muzlu Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "kavunlu-dondurma",
+          "name": {
+            "tr": "Kavunlu Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "portakalli-dondurma",
+          "name": {
+            "tr": "Portakallı Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "yogurtlu-dondurma",
+          "name": {
+            "tr": "Yoğurtlu Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "cevizli-dondurma",
+          "name": {
+            "tr": "Cevizli Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "cookies-dondurma",
+          "name": {
+            "tr": "Cookies Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "frambuaz-dondurma",
+          "name": {
+            "tr": "Frambuaz Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260
+        },
+        {
+          "id": "karisik-dondurma",
+          "name": {
+            "tr": "Karışık Dondurma"
+          },
+          "desc": {
+            "tr": "5 top"
+          },
+          "price": 260,
+          "images": [
+            "img/dondurma.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mutfak-tatlilari",
+      "name": {
+        "tr": "Mutfak Tatlıları"
+      },
+      "image": "img/cat-mutfak-tatlilari.webp",
+      "items": [
+        {
+          "id": "fondu-taze-meyveli-sicak-cikolatali",
+          "name": {
+            "tr": "Fondü Taze Meyveli Sıcak Çikolatalı"
+          },
+          "desc": {
+            "tr": "Sıcak bitter çikolata eşliğinde taze mevsim meyveleri"
+          },
+          "price": 320
+        },
+        {
+          "id": "cikolatali-sufle",
+          "name": {
+            "tr": "Çikolatalı Sufle"
+          },
+          "desc": {
+            "tr": "Sıcak akışkanlı çikolatalı sosu ve yanında sade dondurma ile"
+          },
+          "price": 250
+        },
+        {
+          "id": "waffle",
+          "name": {
+            "tr": "Waffle"
+          },
+          "desc": {
+            "tr": "Sıcak çıtır waffle hamurunda özel çikolata ve taze mevsim meyveleri eşliğinde"
+          },
+          "price": 320,
+          "images": [
+            "img/waffle.webp"
+          ]
+        },
+        {
+          "id": "kunefe-sade",
+          "name": {
+            "tr": "Künefe Sade"
+          },
+          "desc": {
+            "tr": "İsteğe göre dondurma ve kaymak ekstradır"
+          },
+          "price": 200
+        },
+        {
+          "id": "kunefe-fistikli",
+          "name": {
+            "tr": "Künefe Fıstıklı"
+          },
+          "desc": {
+            "tr": "İsteğe göre dondurma ve kaymak ekstradır"
+          },
+          "price": 260,
+          "images": [
+            "img/kunefe.webp"
+          ]
+        },
+        {
+          "id": "katmer",
+          "name": {
+            "tr": "Katmer"
+          },
+          "price": 250
+        },
+        {
+          "id": "kizarmis-dondurma",
+          "name": {
+            "tr": "Kızarmış Dondurma"
+          },
+          "price": 200
+        },
+        {
+          "id": "kruvasan-spesiyal",
+          "name": {
+            "tr": "Kruvasan Spesiyal"
+          },
+          "price": 200,
+          "images": [
+            "img/kruvasan-spesiyal.webp"
+          ]
+        },
+        {
+          "id": "ek-dondurma",
+          "name": {
+            "tr": "Ek Dondurma"
+          },
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": "petifur-cesitleri",
+      "name": {
+        "tr": "Petifür Çeşitleri"
+      },
+      "image": "img/cat-petifur.webp",
+      "items": [
+        {
+          "id": "kucuk-ekler-beyaz-kremali",
+          "name": {
+            "tr": "Küçük Ekler (Beyaz Kremalı)"
+          },
+          "desc": {
+            "tr": "6 adet"
+          },
+          "price": 200
+        },
+        {
+          "id": "tartelet-cesitleri",
+          "name": {
+            "tr": "Tartelet Çeşitleri"
+          },
+          "desc": {
+            "tr": "6 adet. Çilekli, kivili, muzlu, frambuazlı, ananaslı, vişneli"
+          },
+          "price": 200
+        },
+        {
+          "id": "az-porsiyon-ekler-ve-tartelet-cesitleri",
+          "name": {
+            "tr": "Az Porsiyon Ekler ve Tartelet Çeşitleri"
+          },
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "kremali-dilim-pastalar",
+      "name": {
+        "tr": "Kremalı Dilim Pastalar"
+      },
+      "image": "img/cat-kremali-pastalar.webp",
+      "items": [
+        {
+          "id": "dubai-pasta",
+          "name": {
+            "tr": "Dubai Pasta"
+          },
+          "price": 250
+        },
+        {
+          "id": "milfoy-laz-boregi",
+          "name": {
+            "tr": "Milföy (Laz Böreği)"
+          },
+          "price": 100
+        },
+        {
+          "id": "cilekli-beyaz",
+          "name": {
+            "tr": "Çilekli Beyaz"
+          },
+          "price": 250
+        },
+        {
+          "id": "karisik-meyveli-beyaz",
+          "name": {
+            "tr": "Karışık Meyveli Beyaz"
+          },
+          "price": 250
+        },
+        {
+          "id": "frambuazli-beyaz",
+          "name": {
+            "tr": "Frambuazlı Beyaz"
+          },
+          "price": 250
+        },
+        {
+          "id": "cikolatali-sade",
+          "name": {
+            "tr": "Çikolatalı Sade"
+          },
+          "price": 250
+        },
+        {
+          "id": "cikolatali-muzlu",
+          "name": {
+            "tr": "Çikolatalı Muzlu"
+          },
+          "price": 250
+        },
+        {
+          "id": "cikolatali-cilekli",
+          "name": {
+            "tr": "Çikolatalı Çilekli"
+          },
+          "price": 250
+        },
+        {
+          "id": "cikolatali-fistik-drajeli",
+          "name": {
+            "tr": "Çikolatalı Fıstık Drajeli"
+          },
+          "price": 250
+        },
+        {
+          "id": "cikolatali-sarma",
+          "name": {
+            "tr": "Çikolatalı Sarma"
+          },
+          "price": 250
+        },
+        {
+          "id": "cikolatali-soslu-muzlu-sarma",
+          "name": {
+            "tr": "Çikolatalı Soslu Muzlu Sarma"
+          },
+          "price": 250
+        },
+        {
+          "id": "mickey-mouse-pasta",
+          "name": {
+            "tr": "Mickey Mouse Pasta"
+          },
+          "price": 250
+        },
+        {
+          "id": "ugur-bocegi",
+          "name": {
+            "tr": "Uğur Böceği"
+          },
+          "price": 250,
+          "images": [
+            "img/ugur-bocegi.webp"
+          ]
+        },
+        {
+          "id": "ari-pasta",
+          "name": {
+            "tr": "Arı Pasta"
+          },
+          "price": 250
+        },
+        {
+          "id": "kirpi-pasta",
+          "name": {
+            "tr": "Kirpi Pasta"
+          },
+          "price": 250
+        }
+      ]
+    },
+    {
+      "id": "sutlu-tatlilar",
+      "name": {
+        "tr": "Sütlü Tatlılar"
+      },
+      "image": "img/cat-sutlu-tatlilar.webp",
+      "items": [
+        {
+          "id": "dubai-kup",
+          "name": {
+            "tr": "Dubai Kup"
+          },
+          "price": 250
+        },
+        {
+          "id": "supangle",
+          "name": {
+            "tr": "Supangle"
+          },
+          "price": 200
+        },
+        {
+          "id": "kase-profiterol",
+          "name": {
+            "tr": "Kase Profiterol"
+          },
+          "price": 200
+        },
+        {
+          "id": "dokme-profiterol",
+          "name": {
+            "tr": "Dökme Profiterol"
+          },
+          "desc": {
+            "tr": "Özel sosu ile"
+          },
+          "price": 250
+        },
+        {
+          "id": "kup-cesitleri-buyuk",
+          "name": {
+            "tr": "Kup Çeşitleri (Büyük)"
+          },
+          "desc": {
+            "tr": "Frambuazlı, lotuslu, orman meyveli, yaban mersinli, meyveli"
+          },
+          "price": 230
+        },
+        {
+          "id": "magnolya",
+          "name": {
+            "tr": "Magnolya"
+          },
+          "price": 200
+        },
+        {
+          "id": "sutlu-tralice",
+          "name": {
+            "tr": "Sütlü Traliçe"
+          },
+          "price": 200
+        },
+        {
+          "id": "turbo-sutlac",
+          "name": {
+            "tr": "Turbo Sütlaç"
+          },
+          "desc": {
+            "tr": "Ballı, fındıklı"
+          },
+          "price": 240
+        },
+        {
+          "id": "firin-sutlac",
+          "name": {
+            "tr": "Fırın Sütlaç"
+          },
+          "price": 200,
+          "images": [
+            "img/firin-sutlac.webp"
+          ]
+        },
+        {
+          "id": "kazandibi",
+          "name": {
+            "tr": "Kazandibi"
+          },
+          "price": 200
+        },
+        {
+          "id": "tavuk-gogsu",
+          "name": {
+            "tr": "Tavuk Göğsü"
+          },
+          "price": 200
+        },
+        {
+          "id": "asure",
+          "name": {
+            "tr": "Aşure"
+          },
+          "price": 230
+        },
+        {
+          "id": "biskuvili-muhallebi",
+          "name": {
+            "tr": "Bisküvili Muhallebi"
+          },
+          "price": 200
+        },
+        {
+          "id": "sakizli-muhallebi",
+          "name": {
+            "tr": "Sakızlı Muhallebi"
+          },
+          "price": 200
+        },
+        {
+          "id": "kadayifli-muhallebi",
+          "name": {
+            "tr": "Kadayıflı Muhallebi"
+          },
+          "price": 200
+        },
+        {
+          "id": "spoonful",
+          "name": {
+            "tr": "Spoonful"
+          },
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": "adet-pastalar",
+      "name": {
+        "tr": "Adet Pastalar"
+      },
+      "image": "img/cat-adet-pastalar.webp",
+      "items": [
+        {
+          "id": "pistachio",
+          "name": {
+            "tr": "Pistachio"
+          },
+          "price": 250
+        },
+        {
+          "id": "san-sebastian",
+          "name": {
+            "tr": "San Sebastian"
+          },
+          "price": 250
+        },
+        {
+          "id": "cilekli-prenses",
+          "name": {
+            "tr": "Çilekli Prenses"
+          },
+          "price": 250
+        },
+        {
+          "id": "muzlu-malaga",
+          "name": {
+            "tr": "Muzlu Malaga"
+          },
+          "price": 250
+        },
+        {
+          "id": "ibiza",
+          "name": {
+            "tr": "İbiza"
+          },
+          "price": 230
+        },
+        {
+          "id": "tiramisu",
+          "name": {
+            "tr": "Tiramisu"
+          },
+          "price": 230,
+          "images": [
+            "img/tiramisu.webp"
+          ]
+        },
+        {
+          "id": "cheese-kek",
+          "name": {
+            "tr": "Cheese Kek"
+          },
+          "desc": {
+            "tr": "Portakallı, frambuazlı, limonlu, çilekli"
+          },
+          "price": 230
+        },
+        {
+          "id": "opera-pasta",
+          "name": {
+            "tr": "Opera Pasta"
+          },
+          "price": 230,
+          "images": [
+            "img/opera.webp"
+          ]
+        },
+        {
+          "id": "kase-tiramisu",
+          "name": {
+            "tr": "Kase Tiramisu"
+          },
+          "price": 230
+        },
+        {
+          "id": "fistikli-cilekli-mus",
+          "name": {
+            "tr": "Fıstıklı Çilekli Mus"
+          },
+          "price": 230
+        },
+        {
+          "id": "cikolatali-cilekli-mus",
+          "name": {
+            "tr": "Çikolatalı Çilekli Mus"
+          },
+          "price": 230
+        },
+        {
+          "id": "cilekli-mus",
+          "name": {
+            "tr": "Çilekli Mus"
+          },
+          "price": 230
+        },
+        {
+          "id": "cikolatali-kalpli-mus",
+          "name": {
+            "tr": "Çikolatalı Kalpli Mus"
+          },
+          "price": 230
+        },
+        {
+          "id": "dunya-mus",
+          "name": {
+            "tr": "Dünya Mus"
+          },
+          "price": 230
+        },
+        {
+          "id": "sticks",
+          "name": {
+            "tr": "Sticks"
+          },
+          "price": 230
+        },
+        {
+          "id": "budapeste",
+          "name": {
+            "tr": "Budapeşte"
+          },
+          "price": 230
+        },
+        {
+          "id": "karamino",
+          "name": {
+            "tr": "Karamino"
+          },
+          "price": 230
+        },
+        {
+          "id": "kardinal",
+          "name": {
+            "tr": "Kardinal"
+          },
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": "serbetli-tatli-baklava",
+      "name": {
+        "tr": "Şerbetli Tatlı & Baklava"
+      },
+      "image": "img/cat-serbetli-tatlilar.webp",
+      "note": {
+        "tr": "Az porsiyon 3 adet, tam porsiyon 5 adet. Şöbiyet az porsiyonda 2 adet, tam porsiyonda 4 adet bulunmaktadır."
+      },
+      "items": [
+        {
+          "id": "fistikli-sarma",
+          "name": {
+            "tr": "Fıstıklı Sarma"
+          },
+          "price": 400
+        },
+        {
+          "id": "sade-tereyagli-fistikli-baklava",
+          "name": {
+            "tr": "Sade Tereyağlı Fıstıklı Baklava"
+          },
+          "price": 320
+        },
+        {
+          "id": "fistikli-baklava",
+          "name": {
+            "tr": "Fıstıklı Baklava"
+          },
+          "price": 300,
+          "images": [
+            "img/baklava.webp"
+          ]
+        },
+        {
+          "id": "fistikli-prenses",
+          "name": {
+            "tr": "Fıstıklı Prenses"
+          },
+          "price": 300
+        },
+        {
+          "id": "fistikli-sobiyet",
+          "name": {
+            "tr": "Fıstıklı Şöbiyet"
+          },
+          "price": 300
+        },
+        {
+          "id": "cevizli-sobiyet",
+          "name": {
+            "tr": "Cevizli Şöbiyet"
+          },
+          "price": 230
+        },
+        {
+          "id": "fistikli-sari-burma",
+          "name": {
+            "tr": "Fıstıklı Sarı Burma"
+          },
+          "price": 300
+        },
+        {
+          "id": "fistikli-dilber-dudagi",
+          "name": {
+            "tr": "Fıstıklı Dilber Dudağı"
+          },
+          "price": 300
+        },
+        {
+          "id": "fistikli-saray-sarma",
+          "name": {
+            "tr": "Fıstıklı Saray Sarma"
+          },
+          "price": 300
+        },
+        {
+          "id": "laz-boregi-serbetli",
+          "name": {
+            "tr": "Laz Böreği (Şerbetli)"
+          },
+          "price": 230
+        },
+        {
+          "id": "fistikli-havuc-dilimi",
+          "name": {
+            "tr": "Fıstıklı Havuç Dilimi"
+          },
+          "price": 300
+        },
+        {
+          "id": "cevizli-baklava",
+          "name": {
+            "tr": "Cevizli Baklava"
+          },
+          "price": 230
+        },
+        {
+          "id": "cevizli-sari-burma",
+          "name": {
+            "tr": "Cevizli Sarı Burma"
+          },
+          "price": 230
+        },
+        {
+          "id": "findikli-baklava",
+          "name": {
+            "tr": "Fındıklı Baklava"
+          },
+          "price": 230
+        },
+        {
+          "id": "findikli-sari-burma",
+          "name": {
+            "tr": "Fındıklı Sarı Burma"
+          },
+          "price": 230
+        },
+        {
+          "id": "cevizli-dolma",
+          "name": {
+            "tr": "Cevizli Dolma"
+          },
+          "price": 230
+        },
+        {
+          "id": "karisik-tatli",
+          "name": {
+            "tr": "Karışık Tatlı"
+          },
+          "price": 230
+        },
+        {
+          "id": "bulbul-yuvasi",
+          "name": {
+            "tr": "Bülbül Yuvası"
+          },
+          "price": 230
+        },
+        {
+          "id": "findikli-soguk-baklava",
+          "name": {
+            "tr": "Fındıklı Soğuk Baklava"
+          },
+          "price": 230
+        },
+        {
+          "id": "fistikli-soguk-baklava",
+          "name": {
+            "tr": "Fıstıklı Soğuk Baklava"
+          },
+          "price": 300
+        },
+        {
+          "id": "fistikli-kadayif",
+          "name": {
+            "tr": "Fıstıklı Kadayıf"
+          },
+          "price": 230
+        },
+        {
+          "id": "cevizli-kadayif",
+          "name": {
+            "tr": "Cevizli Kadayıf"
+          },
+          "price": 180
+        },
+        {
+          "id": "az-porsiyon-findikli",
+          "name": {
+            "tr": "Az Porsiyon Fındıklı"
+          },
+          "price": 150
+        },
+        {
+          "id": "az-porsiyon-fistikli",
+          "name": {
+            "tr": "Az Porsiyon Fıstıklı"
+          },
+          "price": 200
+        },
+        {
+          "id": "az-porsiyon-cevizli",
+          "name": {
+            "tr": "Az Porsiyon Cevizli"
+          },
+          "price": 150
+        }
+      ]
+    },
+    {
+      "id": "hamur-tatlilari",
+      "name": {
+        "tr": "Hamur Tatlıları"
+      },
+      "image": "img/cat-hamur-tatlilari.webp",
+      "items": [
+        {
+          "id": "tulumba",
+          "name": {
+            "tr": "Tulumba"
+          },
+          "price": 100,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon (8 adet)"
+              },
+              "price": 180
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon (5 adet)"
+              },
+              "price": 100
+            }
+          ],
+          "images": [
+            "img/tulumba.webp"
+          ]
+        },
+        {
+          "id": "misket-lokma-tatlisi",
+          "name": {
+            "tr": "Misket Lokma Tatlısı"
+          },
+          "desc": {
+            "tr": "8 adet"
+          },
+          "price": 180,
+          "images": [
+            "img/lokma.webp"
+          ]
+        },
+        {
+          "id": "halka-tatlisi",
+          "name": {
+            "tr": "Halka Tatlısı"
+          },
+          "desc": {
+            "tr": "8 adet"
+          },
+          "price": 180
+        },
+        {
+          "id": "sekerpare-findikli",
+          "name": {
+            "tr": "Şekerpare Fındıklı"
+          },
+          "price": 100,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon (3 adet)"
+              },
+              "price": 180
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon (2 adet)"
+              },
+              "price": 100
+            }
+          ]
+        },
+        {
+          "id": "sekerpare-fistikli",
+          "name": {
+            "tr": "Şekerpare Fıstıklı"
+          },
+          "price": 100,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon (3 adet)"
+              },
+              "price": 180
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon (2 adet)"
+              },
+              "price": 100
+            }
+          ],
+          "images": [
+            "img/sekerpare.webp"
+          ]
+        },
+        {
+          "id": "cikolatali-sekerpare",
+          "name": {
+            "tr": "Çikolatalı Şekerpare"
+          },
+          "price": 100,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon (3 adet)"
+              },
+              "price": 180
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon (2 adet)"
+              },
+              "price": 100
+            }
+          ]
+        },
+        {
+          "id": "ekmek-kadayifi-kaymakli",
+          "name": {
+            "tr": "Ekmek Kadayıfı (Kaymaklı)"
+          },
+          "desc": {
+            "tr": "1 adet"
+          },
+          "price": 260
+        },
+        {
+          "id": "kalburabasti",
+          "name": {
+            "tr": "Kalburabastı"
+          },
+          "price": 100,
+          "variants": [
+            {
+              "name": {
+                "tr": "Porsiyon (3 adet)"
+              },
+              "price": 180
+            },
+            {
+              "name": {
+                "tr": "Az Porsiyon (2 adet)"
+              },
+              "price": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soguk-icecekler",
+      "name": {
+        "tr": "Soğuk İçecekler"
+      },
+      "image": "img/cat-soguk-icecekler.webp",
+      "items": [
+        {
+          "id": "su",
+          "name": {
+            "tr": "Su"
+          },
+          "price": 25
+        },
+        {
+          "id": "soda",
+          "name": {
+            "tr": "Soda"
+          },
+          "price": 50
+        },
+        {
+          "id": "meyveli-sodalar",
+          "name": {
+            "tr": "Meyveli Sodalar"
+          },
+          "desc": {
+            "tr": "Limonlu, portakal, vişne, karışık"
+          },
+          "price": 60
+        },
+        {
+          "id": "ayran-kucuk-kutu",
+          "name": {
+            "tr": "Ayran (Küçük Kutu)"
+          },
+          "price": 45
+        },
+        {
+          "id": "ayran-buyuk-kutu",
+          "name": {
+            "tr": "Ayran (Büyük Kutu)"
+          },
+          "price": 50
+        },
+        {
+          "id": "coca-cola",
+          "name": {
+            "tr": "Coca-Cola"
+          },
+          "price": 90
+        },
+        {
+          "id": "fanta",
+          "name": {
+            "tr": "Fanta"
+          },
+          "price": 90
+        },
+        {
+          "id": "sprite",
+          "name": {
+            "tr": "Sprite"
+          },
+          "price": 90
+        },
+        {
+          "id": "limonata-dogal-el-yapimi",
+          "name": {
+            "tr": "Limonata (Doğal, El Yapımı)"
+          },
+          "price": 100,
+          "images": [
+            "img/limonata.webp"
+          ]
+        },
+        {
+          "id": "nar-suyu-dogal-sikma",
+          "name": {
+            "tr": "Nar Suyu (Doğal, Sıkma)"
+          },
+          "price": 150
+        },
+        {
+          "id": "sikma-portakal",
+          "name": {
+            "tr": "Sıkma Portakal"
+          },
+          "price": 150,
+          "images": [
+            "img/portakal.webp"
+          ]
+        },
+        {
+          "id": "taze-sikilmis-karisik-meyve-suyu",
+          "name": {
+            "tr": "Taze Sıkılmış Karışık Meyve Suyu"
+          },
+          "price": 170
+        },
+        {
+          "id": "ice-tea",
+          "name": {
+            "tr": "Ice Tea"
+          },
+          "desc": {
+            "tr": "Limon, şeftali, mango"
+          },
+          "price": 90
+        },
+        {
+          "id": "didi-kucuk",
+          "name": {
+            "tr": "Didi Küçük"
+          },
+          "desc": {
+            "tr": "Limon, şeftali, çilek"
+          },
+          "price": 90
+        },
+        {
+          "id": "didi-buyuk",
+          "name": {
+            "tr": "Didi Büyük"
+          },
+          "desc": {
+            "tr": "Limon, şeftali, çilek, bergamot"
+          },
+          "price": 95
+        },
+        {
+          "id": "cappy-cesitleri",
+          "name": {
+            "tr": "Cappy Çeşitleri"
+          },
+          "desc": {
+            "tr": "Şeftali, vişne, karışık, kayısı, portakal"
+          },
+          "price": 90
+        },
+        {
+          "id": "mini-cappy-cesitleri",
+          "name": {
+            "tr": "Mini Cappy Çeşitleri"
+          },
+          "desc": {
+            "tr": "Şeftali, vişne, karışık, kayısı, portakal"
+          },
+          "price": 40
+        },
+        {
+          "id": "ufuk-gazoz",
+          "name": {
+            "tr": "Ufuk Gazoz"
+          },
+          "price": 60
+        },
+        {
+          "id": "karadut-suyu",
+          "name": {
+            "tr": "Karadut Suyu"
+          },
+          "price": 100
+        },
+        {
+          "id": "corcil",
+          "name": {
+            "tr": "Çörçil"
+          },
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "kahveler",
+      "name": {
+        "tr": "Kahveler"
+      },
+      "image": "img/cat-kahveler.webp",
+      "items": [
+        {
+          "id": "turk-kahvesi",
+          "name": {
+            "tr": "Türk Kahvesi"
+          },
+          "price": 100,
+          "images": [
+            "img/turk-kahvesi.webp"
+          ]
+        },
+        {
+          "id": "cappuccino",
+          "name": {
+            "tr": "Cappuccino"
+          },
+          "price": 145
+        },
+        {
+          "id": "mocha",
+          "name": {
+            "tr": "Mocha"
+          },
+          "desc": {
+            "tr": "Espresso üzerine sıcak çikolata, süt ve süt köpüğü"
+          },
+          "price": 145
+        },
+        {
+          "id": "nescafe",
+          "name": {
+            "tr": "Nescafe"
+          },
+          "price": 145
+        },
+        {
+          "id": "sutlu-nescafe",
+          "name": {
+            "tr": "Sütlü Nescafe"
+          },
+          "price": 145
+        },
+        {
+          "id": "hakiki-sicak-cikolata",
+          "name": {
+            "tr": "Hakiki Sıcak Çikolata"
+          },
+          "price": 230,
+          "images": [
+            "img/sicak-cikolata.webp"
+          ]
+        },
+        {
+          "id": "filtre-kahve",
+          "name": {
+            "tr": "Filtre Kahve"
+          },
+          "price": 145
+        },
+        {
+          "id": "espresso",
+          "name": {
+            "tr": "Espresso"
+          },
+          "desc": {
+            "tr": "Espressonun süt köpüğüyle sunulmuş hoş lezzeti"
+          },
+          "price": 120
+        },
+        {
+          "id": "macchiato",
+          "name": {
+            "tr": "Macchiato"
+          },
+          "price": 145
+        },
+        {
+          "id": "americano",
+          "name": {
+            "tr": "Americano"
+          },
+          "desc": {
+            "tr": "Büyük fincanda espressonun sıcak suyla sunulan keyifli içeceği"
+          },
+          "price": 145
+        },
+        {
+          "id": "latte",
+          "name": {
+            "tr": "Latte"
+          },
+          "desc": {
+            "tr": "Süt, espresso üzerine krema ve rendelenmiş çikolatanın mutluluğu"
+          },
+          "price": 145
+        },
+        {
+          "id": "aromali-latte",
+          "name": {
+            "tr": "Aromalı Latte"
+          },
+          "price": 240
+        }
+      ]
+    },
+    {
+      "id": "sicak-icecekler",
+      "name": {
+        "tr": "Sıcak İçecekler"
+      },
+      "image": "img/cat-sicak-icecekler.webp",
+      "items": [
+        {
+          "id": "bardak-cay",
+          "name": {
+            "tr": "Bardak Çay"
+          },
+          "price": 40,
+          "images": [
+            "img/cay.webp"
+          ]
+        },
+        {
+          "id": "cam-fincan-cay",
+          "name": {
+            "tr": "Cam Fincan Çay"
+          },
+          "price": 50
+        },
+        {
+          "id": "aromatik-cay",
+          "name": {
+            "tr": "Aromatik Çay"
+          },
+          "desc": {
+            "tr": "Nane, limon, papatya, kuşburnu, elma, adaçayı, böğürtlen, rezene, ıhlamur"
+          },
+          "price": 60
+        },
+        {
+          "id": "hakiki-dogal-sahlep",
+          "name": {
+            "tr": "Hakiki Doğal Sahlep"
+          },
+          "price": 120
+        }
+      ]
+    },
+    {
+      "id": "dogal-bitki-caylari",
+      "name": {
+        "tr": "Doğal Bitki Çayları"
+      },
+      "image": "img/cat-bitki-caylari.webp",
+      "items": [
+        {
+          "id": "karadut-cayi",
+          "name": {
+            "tr": "Karadut Çayı"
+          },
+          "price": 150
+        },
+        {
+          "id": "ihlamur",
+          "name": {
+            "tr": "Ihlamur"
+          },
+          "price": 150
+        },
+        {
+          "id": "papatya",
+          "name": {
+            "tr": "Papatya"
+          },
+          "price": 150
+        },
+        {
+          "id": "kusburnu",
+          "name": {
+            "tr": "Kuşburnu"
+          },
+          "price": 150
+        },
+        {
+          "id": "bogurtlen",
+          "name": {
+            "tr": "Böğürtlen"
+          },
+          "price": 150
+        },
+        {
+          "id": "kis-cayi",
+          "name": {
+            "tr": "Kış Çayı"
+          },
+          "price": 150
+        },
+        {
+          "id": "elma-cayi",
+          "name": {
+            "tr": "Elma Çayı"
+          },
+          "price": 150
+        },
+        {
+          "id": "nane-limon",
+          "name": {
+            "tr": "Nane Limon"
+          },
+          "price": 150
+        },
+        {
+          "id": "rezene",
+          "name": {
+            "tr": "Rezene"
+          },
+          "price": 150
+        },
+        {
+          "id": "nar-cayi",
+          "name": {
+            "tr": "Nar Çayı"
+          },
+          "price": 150
+        },
+        {
+          "id": "kivi-cayi",
+          "name": {
+            "tr": "Kivi Çayı"
+          },
+          "price": 150
+        },
+        {
+          "id": "tropikal-meyveli-cay",
+          "name": {
+            "tr": "Tropikal Meyveli Çay"
+          },
+          "price": 150
+        }
+      ]
+    },
+    {
+      "id": "soguk-kahveler",
+      "name": {
+        "tr": "Soğuk Kahveler"
+      },
+      "image": "img/cat-soguk-kahveler.webp",
+      "items": [
+        {
+          "id": "ice-coffee",
+          "name": {
+            "tr": "Ice Coffee"
+          },
+          "desc": {
+            "tr": "Soğuk süt, soğuk espresso, şeker şurubu, buz, rende çikolatayla sunumu"
+          },
+          "price": 240,
+          "images": [
+            "img/ice-coffee.webp"
+          ]
+        },
+        {
+          "id": "vanilya-dreams",
+          "name": {
+            "tr": "Vanilya Dreams"
+          },
+          "desc": {
+            "tr": "Espresso, 2 cl vanilya şurubu, buz ve soğuk süt"
+          },
+          "price": 240
+        },
+        {
+          "id": "affogato",
+          "name": {
+            "tr": "Affogato"
+          },
+          "desc": {
+            "tr": "Vanilya, fındıklı ve bademli dondurma, tek espresso"
+          },
+          "price": 240
+        },
+        {
+          "id": "vanilla-supreme",
+          "name": {
+            "tr": "Vanilla Supreme"
+          },
+          "desc": {
+            "tr": "Espresso, buz, vanilyalı frappe, fındık şurubu ve soğuk süt"
+          },
+          "price": 240
+        },
+        {
+          "id": "mangospena",
+          "name": {
+            "tr": "Mangospena"
+          },
+          "desc": {
+            "tr": "Espresso, buz, vanilyalı frappe, ananas şurubu, soğuk süt"
+          },
+          "price": 240
+        },
+        {
+          "id": "black-forest",
+          "name": {
+            "tr": "Black Forest"
+          },
+          "desc": {
+            "tr": "Espresso, buz, çikolatalı frappe, ananas şurubu, soğuk süt"
+          },
+          "price": 240
+        },
+        {
+          "id": "bananassimo",
+          "name": {
+            "tr": "Bananassimo"
+          },
+          "desc": {
+            "tr": "Espresso, buz, çikolatalı frappe, karamel şurubu, soğuk süt"
+          },
+          "price": 240
+        }
+      ]
+    },
+    {
+      "id": "milkshake",
+      "name": {
+        "tr": "Milkshake"
+      },
+      "image": "img/cat-milkshake.webp",
+      "items": [
+        {
+          "id": "cikolatali-milkshake",
+          "name": {
+            "tr": "Çikolatalı Milkshake"
+          },
+          "price": 280
+        },
+        {
+          "id": "cilekli-milkshake",
+          "name": {
+            "tr": "Çilekli Milkshake"
+          },
+          "price": 280
+        },
+        {
+          "id": "vanilyali-milkshake",
+          "name": {
+            "tr": "Vanilyalı Milkshake"
+          },
+          "price": 280
+        }
+      ]
+    },
+    {
+      "id": "aromali-latte-cesitleri",
+      "name": {
+        "tr": "Aromalı Latte Çeşitleri"
+      },
+      "image": "img/cat-aromali-latte.webp",
+      "items": [
+        {
+          "id": "latte-karamel",
+          "name": {
+            "tr": "Latte Karamel"
+          },
+          "desc": {
+            "tr": "Tek espresso, 1 cl karamel şurubu, sıcak süt ve köpüğü"
+          },
+          "price": 240
+        },
+        {
+          "id": "latte-vanilya",
+          "name": {
+            "tr": "Latte Vanilya"
+          },
+          "desc": {
+            "tr": "Tek espresso, 1 cl vanilya şurubu, sıcak süt ve süt köpüğü"
+          },
+          "price": 240
+        },
+        {
+          "id": "latte-findik",
+          "name": {
+            "tr": "Latte Fındık"
+          },
+          "desc": {
+            "tr": "Tek espresso, 1 cl fındık şurubu, sıcak süt ve süt köpüğü"
+          },
+          "price": 240
+        }
+      ]
+    },
+    {
+      "id": "kokteyller",
+      "name": {
+        "tr": "Kokteyller"
+      },
+      "image": "img/cat-kokteyller.webp",
+      "items": [
+        {
+          "id": "grecian",
+          "name": {
+            "tr": "Grecian"
+          },
+          "desc": {
+            "tr": "Şeftali, portakal, limon suyu"
+          },
+          "price": 260
+        },
+        {
+          "id": "crazy",
+          "name": {
+            "tr": "Crazy"
+          },
+          "desc": {
+            "tr": "Buz, limon, vişne, nar şurubu"
+          },
+          "price": 260
+        },
+        {
+          "id": "cardinal",
+          "name": {
+            "tr": "Cardinal"
+          },
+          "desc": {
+            "tr": "Elma suyu, vanilyalı dondurma"
+          },
+          "price": 260
+        },
+        {
+          "id": "orange-ice",
+          "name": {
+            "tr": "Orange Ice"
+          },
+          "desc": {
+            "tr": "Portakal suyu, vanilyalı dondurma"
+          },
+          "price": 260
+        },
+        {
+          "id": "sour-cocktail",
+          "name": {
+            "tr": "Sour Cocktail"
+          },
+          "desc": {
+            "tr": "Limonlu dondurma, limon suyu"
+          },
+          "price": 260
+        },
+        {
+          "id": "black-yellow",
+          "name": {
+            "tr": "Black Yellow"
+          },
+          "desc": {
+            "tr": "Vişne suyu, limon suyu, soda"
+          },
+          "price": 260
+        },
+        {
+          "id": "unpam-special",
+          "name": {
+            "tr": "Unpam Special"
+          },
+          "desc": {
+            "tr": "Sprite, limon, buz, Blue Curacao"
+          },
+          "price": 260
+        },
+        {
+          "id": "mojito",
+          "name": {
+            "tr": "Mojito"
+          },
+          "desc": {
+            "tr": "Nane, limon, esmer şeker, buz, soda veya Sprite"
+          },
+          "price": 260
+        }
+      ]
+    },
+    {
+      "id": "frozen-smoothie",
+      "name": {
+        "tr": "Frozen & Smoothie"
+      },
+      "image": "img/cat-frozen-smoothie.webp",
+      "items": [
+        {
+          "id": "frozen-melon",
+          "name": {
+            "tr": "Frozen Melon"
+          },
+          "desc": {
+            "tr": "Buz, kavun, şeker şurubu"
+          },
+          "price": 260
+        },
+        {
+          "id": "frozen-karpuzu",
+          "name": {
+            "tr": "Frozen Karpuzu"
+          },
+          "desc": {
+            "tr": "Buz, çilek, şeker şurubu"
+          },
+          "price": 260
+        },
+        {
+          "id": "frozen-limonata",
+          "name": {
+            "tr": "Frozen Limonata"
+          },
+          "desc": {
+            "tr": "Buz, limon, şeker şurubu"
+          },
+          "price": 260
+        },
+        {
+          "id": "frozen-cilek",
+          "name": {
+            "tr": "Frozen Çilek"
+          },
+          "desc": {
+            "tr": "Buz, çilek, şeker şurubu"
+          },
+          "price": 260
+        },
+        {
+          "id": "smoothie-cilek-muz",
+          "name": {
+            "tr": "Smoothie Çilek & Muz"
+          },
+          "desc": {
+            "tr": "Buz, çilek, muz, süt, şeker şurubu"
+          },
+          "price": 260
+        },
+        {
+          "id": "smoothie-kavun",
+          "name": {
+            "tr": "Smoothie Kavun"
+          },
+          "desc": {
+            "tr": "Buz, kavun, süt, şeker şurubu"
+          },
+          "price": 260
+        },
+        {
+          "id": "smoothie-seftali",
+          "name": {
+            "tr": "Smoothie Şeftali"
+          },
+          "desc": {
+            "tr": "Buz, şeftali, süt, şeker şurubu"
+          },
+          "price": 260
+        }
+      ]
+    }
+  ]
+}
