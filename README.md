@@ -11,7 +11,7 @@
 ## Bilgisayarda önizleme
 `index.html`'e çift tıklamak yetmez: tarayıcı güvenlik nedeniyle `menu.json`'u diskten okutmaz.
 Bunun yerine `onizle.bat`'a çift tıkla. Küçük bir yerel sunucu açılır ve menü tarayıcıda
-http://localhost:8000 adresinde görünür. (Python gerekir.)
+http://localhost:8137 adresinde görünür. (Python gerekir.)
 
 ## menu.json kuralları
 1. Metinler çift tırnak içinde: "Kuymak". Sayılar tırnaksız: 280
